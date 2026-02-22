@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="login.html">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo" style="font-size: larger;color: aliceblue;">BudCart</div>
+            <input type="text" style="padding: 5px; width: 500px;" placeholder="Search">
+            <div class="nav-links">
+                <a href="2.html" style="color: aliceblue;">Product  </a>
+                <a href="" style="color: aliceblue;">About  </a>
+                <a href="form.html" style="color: aliceblue;">Contact   </a>
+               
+                <a href="logout.html" style="color: aliceblue;">Logout</a>
+                <a href="cart.html">🛒</a>
+            </div>
+          
+        </nav>
+    </header>
+    <h1 style="color: rgb(255, 255, 255); background-color: rgb(90, 57, 255);"><center>Categories </center> </h1>   
+   <nav style="background-color: rgb(255, 255, 255);">
+    <div class="nav-links">
+<a href="clothing.html" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;color: rgb(0, 0, 0);">Fashion</a>
+<a href="electronics.html"style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;color: rgb(0, 0, 0);">Electronic Gadgets</a>
+<a href="appliance.html" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;color: rgb(0, 0, 0);">Home apliances</a>
+<a href="sports.html" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;color: rgb(0, 0, 0);">Sports Accessories</a>
+<a href="food.html" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;color: rgb(0, 0, 0);">Food Items</a>
+
+</div>
+</nav>
+<div class="container">
+
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1543158181-1274e5362710?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Nuts is good for health</p> 
+$12/-</center>
+<button onclick="addToCart('Nuts',12,'https://images.unsplash.com/photo-1543158181-1274e5362710?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')    "         style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+</div>
+
+<div class="product">
+    <img src="https://images.unsplash.com/photo-1515670112266-c6d33ec59d6b?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>seeds</p>
+$10/-</center>
+<button onclick="addToCart('Seeds',10,'https://images.unsplash.com/photo-1515670112266-c6d33ec59d6b?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"  style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+</div>
+
+<div class="product">
+    <img src="https://images.unsplash.com/photo-1508779018996-601e37fa274e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+    <center><p>Almonds</p>
+    $15/-</center>
+    <button onclick="addToCart('Alomnds',15,'https://images.unsplash.com/photo-1508779018996-601e37fa274e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')" style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+</div>
+
+<div class="product">
+    <img src="https://images.unsplash.com/photo-1510697963685-53101e615777?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+    <center><p>Ball</p>
+        $1/-</center>
+        <button onclick="addToCart('Ball',1,'https://images.unsplash.com/photo-1510697963685-53101e615777?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')" style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+</div>
+
+<div class="product">
+    <img src="https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+    <center><p>Shirt</p>
+        $3/-</center>
+        <button onclick="addToCart('Shirt',3,'https://plus.unsplash.com/premium_photo-1678218594563-9fe0d16c6838?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"              style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+</div>
+
+    <div class="product">
+<img src="https://images.unsplash.com/photo-1731132198530-e4b2dc51d511?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Shoes</p>
+    $5/-</center>
+    <button onclick="addToCart('Shoes',5,'https://images.unsplash.com/photo-1731132198530-e4b2dc51d511?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"          style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1099&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+        <center><p>best watch</p> 
+        $11/-</center>
+        <button onclick="addToCart('watch',11,'https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1099&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"       style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+        </div>
+        
+        <div class="product">
+        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+        <center><p>sunglasses</p> 
+        $20/-</center>
+        <button onclick="addToCart('sunglasses',20,'https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"        style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1553456558-aff63285bdd1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300"height="300">
+            <center><p>pepsi can</p> 
+        $8/-</center>
+        <button onclick="addToCart('pepsi can',8,'https://images.unsplash.com/photo-1553456558-aff63285bdd1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"          style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1564466809058-bf4114d55352?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300"height="300">
+            <center><p>camera</p> 
+        $22/-</center>
+        <button onclick="addToCart('camera',22,'https://images.unsplash.com/photo-1564466809058-bf4114d55352?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"           style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1602094318204-165ad2ab2b20?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300"height="300">
+            <center><p>watch titan</p> 
+        $22/-</center>
+        <button onclick="addToCart(' watch titan',22,'https://images.unsplash.com/photo-1602094318204-165ad2ab2b20?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"        style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?q=80&w=1026&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+        <center><p>Headphones</p>
+            $10/-</center>
+            <button onclick="addToCart('Headphones',10,'https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?q=80&w=1026&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"      style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1595303526913-c7037797ebe7?q=80&w=929&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+        <center><p>Laptop</p>
+            $400/-</center>
+            <button onclick="addToCart('Laptop',400,'https://images.unsplash.com/photo-1595303526913-c7037797ebe7?q=80&w=929&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"            style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+    <div class="product">
+        <img src="https://plus.unsplash.com/premium_photo-1759820276359-42e5785ffc8d?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+        <center><p>Wires</p>
+            $2/-</center>
+            <button onclick="addToCart('Wires',2,'https://plus.unsplash.com/premium_photo-1759820276359-42e5785ffc8d?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"            style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1761311983767-c33f0480e91b?q=80&w=327&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+        <center><p>Mobile</p>
+            $200/-</center>
+            <button onclick="addToCart('Mobile',200,'https://images.unsplash.com/photo-1761311983767-c33f0480e91b?q=80&w=327&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"            style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1631982690223-8aa4be0a2497?q=80&w=464&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+        <center><p></p>
+            $200/-</center>
+            <button style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1489274495757-95c7c837b101?q=80&w=415&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+        <center><p>Ironbox</p>
+            $10/-</center>
+            <button onclick="addToCart('Ironbox',10,'https://images.unsplash.com/photo-1489274495757-95c7c837b101?q=80&w=415&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"     style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1630565267420-34708e46a797?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+        <center><p>Juicer</p>
+            $15/-</center>
+            <button onclick="addToCart('Juicer',15,'https://images.unsplash.com/photo-1630565267420-34708e46a797?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"          style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+    
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1578681994506-b8f463449011?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+        <center><p>Hat</p>
+            $2/-</center>
+            <button onclick="addToCart('Hat',2,'https://images.unsplash.com/photo-1578681994506-b8f463449011?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"          style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=436&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+        <center><p>Jacket</p>
+            $12/-</center>
+            <button onclick="addToCart('Jacket',12,'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=436&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"            style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://plus.unsplash.com/premium_photo-1709033404514-c3953af680b4?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""width="300" height="300">
+        <center><p>Jewelry</p>
+            $58/-</center>
+            <button onclick="addToCart('Jewelry',58,'https://plus.unsplash.com/premium_photo-1709033404514-c3953af680b4?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"          style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+    </div>
+   <div class="product">
+    <img src="https://plus.unsplash.com/premium_photo-1683133958062-12afa652a4fb?q=80&w=926&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Chair</p>
+$10/-</center>
+<button onclick="addToCart('Chair',10,'https://plus.unsplash.com/premium_photo-1683133958062-12afa652a4fb?q=80&w=926&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"         style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1667312939978-64cf31718a6e?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Lamp</p>
+$11/-</center>
+<button onclick="addToCart('Lamp',11,'https://images.unsplash.com/photo-1667312939978-64cf31718a6e?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"          style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1615891618972-799500c621b9?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Vase</p>
+$5/-</center>
+<button onclick="addToCart('Vase',5,'https://images.unsplash.com/photo-1615891618972-799500c621b9?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"   style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1727192807128-0cee790dcc83?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Sofa</p>
+$30/-</center>
+<button onclick="addToCart('Sofa',30,'https://images.unsplash.com/photo-1727192807128-0cee790dcc83?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"          style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Bed</p>
+$35/-</center>
+<button onclick="addToCart('Bed',35,'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"         style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?q=80&w=869&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Clock</p>
+$15/-</center>
+<button onclick="addToCart('Clock',15,'https://images.unsplash.com/photo-1533090161767-e6ffed986c88?q=80&w=869&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"        style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://plus.unsplash.com/premium_photo-1682435566673-cedb75cd7459?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Football kit</p>
+$25/-</center>
+<button onclick="addToCart('Football',25,'https://plus.unsplash.com/premium_photo-1682435566673-cedb75cd7459?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')
+
+"     style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1567113379515-6e85e7168eb1?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Baseketball</p>
+$7/-</center>
+<button style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://plus.unsplash.com/premium_photo-1670505059783-228b77d8df17?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Dumbel</p>
+$8/-</center>
+<button style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1605050825345-39bfc6eced70?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Helmet</p>
+$12/-</center>
+<button style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1759819598850-8783b8aaf7a8?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Racket</p>
+$38/-</center>
+<button style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1693996045899-7cf0ac0229c7?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Protein Powder</p>
+$40/-</center>
+<button style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1693996046514-0406d0773a7d?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Creatine</p>
+$22/-</center>
+<button style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1560689189-65b6ed6228e7?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Energy Drinks</p>
+$8/-</center>
+<button style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://plus.unsplash.com/premium_photo-1664457233868-d2a40c759998?q=80&w=464&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>DJ Console</p>
+$155/-</center>
+<button style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1574966739399-2cb77de5425e?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Glass set</p>
+$32/-</center>
+<button   onclick="addToCart('Glass Set',32,'https://images.unsplash.com/photo-1574966739399-2cb77de5425e?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') " style="background-color: rgb(86, 54, 248);color: rgb(249, 249, 249);padding: 10px;">Add to cart</button>
+   </div> 
+
+   <div class="product">
+    <img src="https://images.unsplash.com/photo-1633793566023-a74b74104acb?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" width="300" height="300">
+<center><p>Cosmetics</p>
+$56/-</center>
+<button  onclick="addToCart('Cosmetics',56,'https://images.unsplash.com/photo-1633793566023-a74b74104acb?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D ')" style="background-color: rgb(86, 54, 248) ; padding: 10px;color: aliceblue;">Add to cart</button>
+   </div> 
+
+
+
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
